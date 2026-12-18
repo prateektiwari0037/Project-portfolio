@@ -1,0 +1,38 @@
+:root,
+html.dark {
+  --bg-primary: #050816;
+  --bg-secondary: #0b1120;
+  --bg-card: #111827;
+  --bg-card-glass: rgba(17, 24, 39, 0.72);
+  --bg-nav: rgba(5, 8, 22, 0.78);
+  --accent-primary: #6366f1;
+  --accent-secondary: #06b6d4;
+  --accent-highlight: #8b5cf6;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #1e293b;
+  --border-glow: rgba(99, 102, 241, 0.35);
+  --status-success: #22c55e;
+  --grid-line: rgba(148, 163, 184, 0.06);
+  --shadow-card: 0 20px 50px -24px rgba(0, 0, 0, 0.75);
+  color-scheme: dark;
+}
+
+html.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-glass: rgba(255, 255, 255, 0.85);
+  --bg-nav: rgba(248, 250, 252, 0.86);
+  --accent-primary: #4f46e5;
+  --accent-secondary: #0891b2;
+  --accent-highlight: #7c3aed;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #e2e8f0;
+  --border-glow: rgba(79, 70, 229, 0.28);
+  --status-success: #16a34a;
+  --grid-line: rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 18px 42px -22px rgba(15, 23, 42, 0.16);
+  color-scheme: light;
+}

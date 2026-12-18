@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none" role="img" aria-label="GLAdiators Coders — Three Minds. One Vision. Limitless Innovation.">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 140) rotate(35) scale(480 340)">
+      <stop stop-color="#6366F1" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 510) rotate(-25) scale(460 320)">
+      <stop stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-grad" x1="100" y1="120" x2="900" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg-grad)" />
+  <rect width="1200" height="630" fill="url(#glow-indigo)" />
+  <rect width="1200" height="630" fill="url(#glow-cyan)" />
+  <!-- Subtle Grid -->
+  <g stroke="#1E293B" stroke-opacity="0.65" stroke-width="1">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200" />
+    <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630" />
+  </g>
+  <!-- Emblem on right -->
+  <g transform="translate(860 155)">
+    <path d="M120 12L218 68V180L120 236L22 180V68L120 12Z" stroke="url(#accent-grad)" stroke-width="5" stroke-linejoin="round" fill="#0B1120" fill-opacity="0.7" />
+    <path d="M120 34V104M46 168L102 135M194 168L138 135" stroke="url(#accent-grad)" stroke-width="5" stroke-linecap="round" />
+    <circle cx="120" cy="34" r="11" fill="#6366F1" stroke="#F8FAFC" stroke-width="3" />
+    <circle cx="46" cy="168" r="11" fill="#06B6D4" stroke="#F8FAFC" stroke-width="3" />
+    <circle cx="194" cy="168" r="11" fill="#8B5CF6" stroke="#F8FAFC" stroke-width="3" />
+    <polygon points="120,88 148,138 92,138" fill="#06B6D4" fill-opacity="0.85" stroke="#F8FAFC" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <!-- Text Block -->
+  <text x="90" y="135" fill="#06B6D4" font-family="monospace" font-size="18" letter-spacing="4" font-weight="600">INNOVATION • ENGINEERING • INTELLIGENCE</text>
+  <text x="90" y="235" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="68" font-weight="700">GLAdiators Coders</text>
+  <text x="90" y="305" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="34" font-weight="500">Three Minds. One Vision. Limitless Innovation.</text>
+  <rect x="90" y="360" width="560" height="2" fill="url(#accent-grad)" opacity="0.7" />
+  <text x="90" y="420" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Flagship Project: BorderGuard AI</text>
+  <text x="90" y="460" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="20">Intelligent Border Surveillance &amp; Security Monitoring System</text>
+  <text x="90" y="545" fill="#6366F1" font-family="monospace" font-size="18">Prateek Tiwari  •  Devansh Maheshwari  •  Anand Rawat</text>
+</svg>

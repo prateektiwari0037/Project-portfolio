@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GLAdiators Coders | Developers, Innovators &amp; Creators of BorderGuard AI</title>
+    <meta
+      name="description"
+      content="Meet GLAdiators Coders, the developers behind BorderGuard AI. Explore our team, technology, digital business cards and intelligent surveillance project."
+    />
+    <meta name="theme-color" content="#050816" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / Social Media Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GLAdiators Coders" />
+    <meta
+      property="og:title"
+      content="GLAdiators Coders | Developers, Innovators &amp; Creators of BorderGuard AI"
+    />
+    <meta
+      property="og:description"
+      content="Meet GLAdiators Coders, the developers behind BorderGuard AI. Explore our team, technology, digital business cards and intelligent surveillance project."
+    />
+    <meta property="og:image" content="/images/branding/og-preview.svg" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="GLAdiators Coders | Developers, Innovators &amp; Creators of BorderGuard AI"
+    />
+    <meta
+      name="twitter:description"
+      content="Meet GLAdiators Coders, the developers behind BorderGuard AI. Explore our team, technology, digital business cards and intelligent surveillance project."
+    />
+    <meta name="twitter:image" content="/images/branding/og-preview.svg" />
+    <!-- __CANONICAL_META__ -->
+
+    <!-- Prevent initial theme flicker before React hydration -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('gladiators-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+          root.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#050816' : '#F8FAFC');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

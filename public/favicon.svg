@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="GLAdiators Coders emblem">
+  <defs>
+    <linearGradient id="gc-grad-main" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="52%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="gc-grad-core" x1="22" y1="20" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#050816" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#gc-grad-main)" stroke-opacity="0.45" stroke-width="1.5" />
+  <!-- Outer geometric triad frame -->
+  <path
+    d="M32 10L51 21V43L32 54L13 43V21L32 10Z"
+    stroke="url(#gc-grad-main)"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <!-- Three converging pathways representing three developers uniting into one vision -->
+  <path
+    d="M32 14V28M17 41L29 33.5M47 41L35 33.5"
+    stroke="url(#gc-grad-main)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <!-- Three mind nodes -->
+  <circle cx="32" cy="14" r="3.4" fill="#6366F1" stroke="#F8FAFC" stroke-width="1.2" />
+  <circle cx="17" cy="41" r="3.4" fill="#06B6D4" stroke="#F8FAFC" stroke-width="1.2" />
+  <circle cx="47" cy="41" r="3.4" fill="#8B5CF6" stroke="#F8FAFC" stroke-width="1.2" />
+  <!-- Central shared-vision prism -->
+  <polygon points="32,25 38.5,36 25.5,36" fill="url(#gc-grad-core)" stroke="#F8FAFC" stroke-width="1.3" stroke-linejoin="round" />
+</svg>
